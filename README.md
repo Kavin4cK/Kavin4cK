@@ -5,7 +5,7 @@
 
 ![Wave](https://capsule-render.vercel.app/api?type=waving&color=00F74D&height=120&section=header&text=👋&fontSize=90&animation=twinkling)
 
-### 🕐 Last Updated: Saturday, December 26, 2026 at 02:13 AM IST
+### 🕐 Last Updated: Saturday, December 26, 2026 at 06:57 AM IST
 
 *Welcome to my profile!*
 
@@ -240,7 +240,7 @@ _No posts yet, stay tuned!_
 <!--START:QUOTE-->
 <div align="center">
 
-> *"Make it work, make it right, make it fast."*
+> *"Clean code always looks like it was written by someone who cares."*
 
 </div>
 <!--END:QUOTE-->
